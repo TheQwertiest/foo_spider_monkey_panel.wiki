@@ -1,4 +1,4 @@
-It is rather simple to migrate from `foo_jscript_panel` to `foo_spider_monkey_panel`: you only need to perform all the steps listed below.  
+It is rather simple to migrate your script from `foo_jscript_panel` to `foo_spider_monkey_panel`: you only need to perform all the steps listed below.  
 Most of these can be automated by using `Find & Replace` command in your favourite text editor.
 
 #### Replace old headers:
