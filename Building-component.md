@@ -5,7 +5,7 @@
  - git client (e.g. GitHub Dekstop).
  - 7zip (for .fb2k-component package creation).
 
-## Build steps
+## Building foo_spider_monkey_panel.dll
 
 1. Prepare Mozilla Spider Monkey engine (ESR60):
    - Either download pre-built binaries and headers from [placeholder link](https://placeholder.com).
