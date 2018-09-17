@@ -1,4 +1,7 @@
-- Replace old headers:
+It is rather simple to migrate from `foo_jscript_panel` to `foo_spider_monkey_panel`: you only need to perform all the steps listed below.  
+Most of these can be automated by using `Find & Replace` command in your favourite text editor.
+
+#### Replace old headers:
 <details><summary>Before</summary><p>
 
 ```
@@ -19,9 +22,9 @@ window.DefinePanel('MyScript', {author: 'Me', version: '1.2.3', features: {drag_
 include(fb.FoobarPath + 'path\\to\\script1.js');
 include(fb.FoobarPath + 'path\\to\\script2.js');
 ```
-</p></details><br/>
+</p></details>
 
-- Remove `.toArray()` and `.Dispose()` methods:
+#### Remove `.toArray()` and `.Dispose()` methods:
 <details><summary>Before</summary><p>
 
 ```
@@ -35,9 +38,9 @@ var artist = artists[0];
 var artists = tfo.EvalWithMetadbs(handle_list);
 var artist = artists[0];
 ```
-</p></details><br/>
+</p></details>
 
-- Replace `FbMetadbHandleList.Item(i)` calls with `FbMetadbHandleList[i]`:
+#### Replace `FbMetadbHandleList.Item(i)` calls with `FbMetadbHandleList[i]`:
 <details><summary>Before</summary><p>
 
 ```
@@ -51,9 +54,9 @@ var item = items.Item(0);
 var items = plman.GetPlaylistItems(plman.ActivePlaylist);
 var item = items[0];
 ```
-</p></details><br/>
+</p></details>
 
-- If there are errors about unknown methods or properties, make sure that corresponding methods and properties have the valid case:
+#### If there are errors about unknown methods or properties, make sure that corresponding methods and properties have the valid case:
 <details><summary>Before</summary><p>
 
 ```
@@ -67,9 +70,9 @@ var items = plman.getPlaylistItems(plman.activePlaylist);
 console.log('Log message')
 var items = plman.GetPlaylistItems(plman.ActivePlaylist);
 ```
-</p></details><br/>
+</p></details>
 
-- Some methods have more rigorous error checks, so you'll have to pass the valid arguments:
+#### Some methods have more rigorous error checks, so you'll have to pass the valid arguments:
 <details><summary>Before</summary><p>
 
 ```
@@ -83,4 +86,4 @@ if (checked) {
     menu.CheckMenuRadioItem(StartIndex, StartIndex, StartIndex);
 }
 ```
-</p></details><br/>
+</p></details>
