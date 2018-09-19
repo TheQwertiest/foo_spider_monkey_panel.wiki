@@ -9,7 +9,7 @@ See [Interface.js][Interface_JS] for the latest detailed documentation.
    - [ES2017/ES8](https://edgecoders.com/whats-new-in-es2017-or-es8-for-javascript-40352b089780).
    - [Full ES2015-ES2017 overview](https://flaviocopes.com/ecmascript/).
 - All methods that returned `VBArray` before return a proper JS array now.
-- `FbMetadbHandleList` items now can be accessed with [] operator.
+- `FbMetadbHandleList` items now can be accessed with [ ] operator.
 - Added global `include('path/to/script.js')` method.  
   This method is like `eval(ReadFile('path/to/script.js'))`, but provides better error reporting and might have more features in the future (e.g. script caching; one time include only aka include guard).
 - Added `window.DefinePanel()` method.  
