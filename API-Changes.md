@@ -29,7 +29,7 @@ See [Interface.js][Interface_JS] for the latest detailed documentation.
 | ------------- |-------------| ----- |
 | Dropped support for Windows XP/Vista (Windows 7 is the minimum requirement) | SpiderMonkey engine and CUI SDK require Windows 7 or higher | Use [foo_jscript_panel](https://github.com/marc2k3/foo_jscript_panel) or upgrade your OS |
 | All methods and properties are case-sensitive | Required by ECMAScript standard | Fix the wrong case :) |
-| Removed `Dispose()` | Not needed anymore: JS GC destroys those by itself now, when corresponding reference count is zero | Remove those methods and assign `null` or `undefined` to variables if needed |
+| Removed `Dispose()` | Not needed anymore: JS GC destroys those by itself now when corresponding reference count is zero | Remove those methods and assign `null` or `undefined` to variables if needed |
 | Removed `toArray()` | Not needed anymore: all corresponding methods return a proper JS array now | Remove those methods |
 | Removed `FbMetadbHandleList.Item()` | Not needed anymore: `FbMetadbHandleList` has proper array accessors now | Replace `.Item(i)` with `[i]` |
 | Removed old `==PREPROCESSOR==` panel header support | Old header could only be used in the main configure panel and was not a proper JS method | Replace with the following:<br>`window.DefinePanel('Panel Name', { author: 'Author', version: 'Version', features: {drag_n_drop: true\|false}} );` |
