@@ -18,7 +18,7 @@
 1. Change current directory to `foo-jscript-panel/scripts`.
 1. Prepare submodules:
    - If you use pre-built SpiderMonkey, execute `prepare_submodules.bat`: this script will download and initialize all submodules and will also apply compatibility patches.
-   - Otherwise, execute `prepare_submodules.bat --skip_mozjs`: this is the same as above, but won't initialize SpiderMonkey dependency.
+   - Otherwise, execute `prepare_submodules.bat --skip_mozjs`: the same as above, but won't initialize SpiderMonkey dependency.
 1. Main solution can be found at `foo-jscript-panel/workspaces/foo_spider_monkey_panel.sln`.
 1. Output artifacts will be placed in `foo-jscript-panel/_result/%Configuration%/bin/`.
 
