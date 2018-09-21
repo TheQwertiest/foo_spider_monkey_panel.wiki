@@ -14,12 +14,12 @@
    - Otherwise, you can build and use your own Mozilla SpiderMonkey engine binaries (ESR60):
      <details><summary>Instructions</summary><p>
      1. Build from the official <a href="https://github.com/mozilla/gecko-dev/tree/esr60">repository</a>.<br>
-     2. Put Spider Monkey engine binaries and headers in `foo_spider_monkey_panel/mozjs` folder using the following pattern:<br>
+     2. Put SpiderMonkey engine binaries and headers in `foo_spider_monkey_panel/mozjs` folder using the following pattern:<br>
         <blockquote>Configuration = Release or Debug<br>
         mozjs / %Configuration% / bin / *.dll<br>
         mozjs / %Configuration% / lib / *.lib<br>
         mozjs / %Configuration% / include / *.h</blockquote>
-     3. Execute `setup.bat --skip_mozjs`: the same as above, but won't initialize SpiderMonkey dependency.
+     3. Execute `setup.bat --skip_mozjs`.
      </p></details>
 1. Main solution can be found at `foo_spider_monkey_panel/workspaces/foo_spider_monkey_panel.sln`.
 1. Output artifacts will be placed in `foo_spider_monkey_panel/_result/%Configuration%/bin/`.
