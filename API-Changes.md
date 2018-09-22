@@ -1,4 +1,4 @@
-See [Interface.js][Interface_JS] for the latest detailed documentation.
+See [Interfaces.js][Interfaces_JS] for the latest detailed documentation.
 
 ## [Unreleased]
 
@@ -35,4 +35,4 @@ See [Interface.js][Interface_JS] for the latest detailed documentation.
 | Removed old `==PREPROCESSOR==` panel header support | Old header could only be used in the main configure panel and was not a proper JS method | Replace with the following:<br>`window.DefinePanel('Panel Name', { author: 'Author', version: 'Version', features: {drag_n_drop: true\|false}} );` |
 | Most methods have much stricter error checks | Before, methods could fail silently without doing anything, which made diagnosing errors unnecessary hard | Fix incorrect calls and arguments |
 
-[Interface_JS]: https://github.com/TheQwertiest/foo_spider_monkey_panel/blob/master/component/docs/js_doc/Interfaces.js
+[Interfaces_JS]: https://github.com/TheQwertiest/foo_spider_monkey_panel/blob/master/component/docs/js_doc/Interfaces.js
