@@ -5,4 +5,5 @@
 * For Developers
    * Component
       * [[Building component|Building component]]
+      * Tips
    * Scripts
