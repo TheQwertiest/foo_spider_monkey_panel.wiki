@@ -4,6 +4,6 @@
 * [[JScript migration guide|JScript to SpiderMonkey migration guide]]
 * For Developers
    * Component
-      * [[Building component|Building component]]
-      * Tips
+      * [[Building|Building component]]
+      * [[Tips|Component development tips]]
    * Scripts
