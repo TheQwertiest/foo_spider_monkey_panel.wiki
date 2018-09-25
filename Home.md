@@ -7,5 +7,11 @@ Welcome to the Spider Monkey Panel wiki!
 * [[API Changes|API Changes]]
 * [[JScript migration guide|JScript to SpiderMonkey migration guide]]
 * For Developers
-   * [[Building component|Building component]]
+   * Component
+      * [[Building|Building component]]
+         * [[Building SpiderMonkey|Building SpiderMonkey]]
+      * [[Tips|Component development tips]]
+   * Scripts
+      * [[Documentation|Script documentation]]
+         * [[Integration in Visual Studio Code, IntelliJ Idea and WebStorm|Integration in Visual Studio Code, IntelliJ Idea and WebStorm]]
 
