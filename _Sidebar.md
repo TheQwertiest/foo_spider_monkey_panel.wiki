@@ -9,4 +9,4 @@
       * [[Tips|Component development tips]]
    * Scripts
       * [[Documentation|Script documentation]]
-         * [[Integration in Visual Studio Code, IntelliJ Idea and WebStorm|Integration in Visual Studio Code, IntelliJ Idea and WebStorm]]
+      * [[Integration in Visual Studio Code, IntelliJ Idea and WebStorm|Integration in Visual Studio Code, IntelliJ Idea and WebStorm]]
