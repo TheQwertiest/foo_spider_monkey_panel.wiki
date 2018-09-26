@@ -12,6 +12,7 @@ Welcome to the Spider Monkey Panel wiki!
    * [[Building|Building component]]
       * [[Building SpiderMonkey|Building SpiderMonkey]]
    * [[Tips|Component development tips]]
+   * [[Component architecture overview|Component architecture overview]] 
 
 
          
