@@ -8,4 +8,4 @@
    * [[Building|Building component]]
       * [[Building SpiderMonkey|Building SpiderMonkey]]
    * [[Tips|Component development tips]]
-
+   * [[Architecture overview|Component architecture overview]] 
