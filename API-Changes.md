@@ -18,7 +18,7 @@ See [Interfaces.js][Interfaces_JS] for the latest detailed documentation.
   - The second argument and all of it's properties are optional.  
   - `drag_n_drop` is `false` by default.
 - Added `utils.CreateHtmlWindow()` method.  
-  This method allows creation of HTML windows rendered by IE engine.  
+  This method allows the creation of HTML windows rendered by IE8 engine.  
   `utils.CreateHtmlWindow(html_code, { width: window_w, height: window_h, title: window_title, data: callback_data, fn: callback_fn })`.  
   - The second argument and all of it's properties are optional.  
   - `data`: will be saved in `window.stored_data` object and can be accessed from JavaScript executed inside HTML window. This data is read-only and should not be modified.  
