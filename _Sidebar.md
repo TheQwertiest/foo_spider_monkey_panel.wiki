@@ -3,7 +3,7 @@
 * [[API Changes|API Changes]]
 * [[Documentation|Script documentation]]
    * [[IDE integration|Integration in Visual Studio Code, IntelliJ Idea and WebStorm]]
-* [[Configure panel|Configure panel]]
+* [[Panel configuration|Panel configuration]]
 * [[JScript migration guide|JScript to SpiderMonkey migration guide]]
 * For component developers
    * [[Building|Building component]]
