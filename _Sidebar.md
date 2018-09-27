@@ -1,11 +1,13 @@
 * [[Home|Home]]
 * [[Installation|Installation]]
-* [[API Changes|API Changes]]
+* Configuration
+   * [[Panel configuration|Panel configuration]]
 * [[Documentation|Script documentation]]
-   * [[Playback stats|Playback stats]]
    * [[IDE integration|Integration in Visual Studio Code, IntelliJ Idea and WebStorm]]
-* [[Panel configuration|Panel configuration]]
-* [[JScript migration guide|JScript to SpiderMonkey migration guide]]
+   * [[API changes|API changes]]
+* Guides
+   * [[Playback stats|Playback stats]]
+   * [[JScript migration guide|JScript to SpiderMonkey migration guide]]
 * For component developers
    * [[Building|Building component]]
       * [[Building SpiderMonkey|Building SpiderMonkey]]
