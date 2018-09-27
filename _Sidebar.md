@@ -2,6 +2,7 @@
 * [[Installation|Installation]]
 * [[API Changes|API Changes]]
 * [[Documentation|Script documentation]]
+   * [[Playback Stats|Playback stats]]
    * [[IDE integration|Integration in Visual Studio Code, IntelliJ Idea and WebStorm]]
 * [[Panel configuration|Panel configuration]]
 * [[JScript migration guide|JScript to SpiderMonkey migration guide]]
