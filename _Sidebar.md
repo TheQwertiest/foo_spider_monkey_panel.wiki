@@ -5,6 +5,7 @@
 * [[Documentation|Script documentation]]
    * [[IDE integration|Integration in Visual Studio Code, IntelliJ Idea and WebStorm]]
    * [[API changes|API changes]]
+   * [[Known bugs|Known bugs]]
 * Guides
    * [[Playback stats|Playback stats]]
    * [[JScript migration guide|JScript to SpiderMonkey migration guide]]
