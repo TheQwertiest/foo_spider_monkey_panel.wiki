@@ -1,5 +1,6 @@
 * [[Home|Home]]
 * [[Installation|Installation]]
+   * [[WINE|WINE]]
 * Configuration
    * [[Panel configuration|Panel configuration]]
 * [[Documentation|Script documentation]]
