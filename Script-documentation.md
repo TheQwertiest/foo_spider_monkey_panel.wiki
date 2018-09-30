@@ -8,10 +8,10 @@ All SMP panels are defined with JavaScript, which is:
 Full documentation can be found in [docs](../blob/master/component/docs) sub-folder inside your `foo_spider_monkey_panel` installation (e.g. `foobar2000/user-components/foo_spider_monkey_panel/docs`)
 
 #### Table of Contents
-- [Handling foobar2000 events](#Handling-foobar2000-events)
-- [Controlling foobar2000 and accessing WinAPI](#Controlling-foobar2000-and-accessing-WinAPI)
-- [Web access and file system access](#Web-access-and-file-system-access)
-- [Samples](#Samples)
+- [Handling foobar2000 events](#handling-foobar2000-events)
+- [Controlling foobar2000 and accessing WinAPI](#controlling-foobar2000-and-accessing-winapi)
+- [Web access and file system access](#web-access-and-file-system-access)
+- [Samples](#samples)
 
 ### Handling foobar2000 events
 
