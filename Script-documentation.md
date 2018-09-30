@@ -32,7 +32,7 @@ These extension are divided in the following namespaces:
 - `gdi`: functions for working with graphics. Most of them are wrappers for Gdi and GdiPlus methods.
 - `plman`: functions for managing foobar2000 playlists.
 - `console`: has only one method `log`, which is used for logging messages to foobar200 console.
-- `utils`: various utility functions.
+- `util`: various utility functions.
 - `window`: functions for working with the current SMP panel and accessing it's properties.
 
 ### Web access and file system access
