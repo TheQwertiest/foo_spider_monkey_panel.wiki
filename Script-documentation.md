@@ -12,7 +12,7 @@ Full documentation can be found in [docs](../blob/master/component/docs) sub-fol
 - [Controlling foobar2000 and accessing WinAPI](#controlling-foobar2000-and-accessing-winapi)
 - [Web access and file system access](#web-access-and-file-system-access)
 - [Samples](#samples)
-
+___
 ### Handling foobar2000 events
 
 Foobar2000 and panel events are translated to callback invocations (see [docs/Callbacks.js](../blob/master/component/docs/Callbacks.js) for the full list), for example: 
