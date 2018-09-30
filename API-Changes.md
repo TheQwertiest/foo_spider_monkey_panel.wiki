@@ -1,6 +1,6 @@
 See [Interfaces.js][Interfaces_JS] for the latest detailed documentation.
 
-## [Unreleased]
+## v1.0.0
 
 Note: despite changing scripting engine to `SpiderMonkey`, the file-system and web access is still provided via ActiveX objects.
 
