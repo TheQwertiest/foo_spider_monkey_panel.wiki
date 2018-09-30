@@ -3,7 +3,7 @@ All SMP panels are defined with JavaScript, which is:
 - Conformant with ECMAScript 2017 (with the exception of modules).
 - Has built-in ActiveX support (so `Microsoft.XMLHTTP` can be used for network access).
 - Has various extensions for managing foobar2000 and interacting with WinAPI.
-- Has no built-in web browser specific objects: e.g. XMLHttpRequest, Web Workers API and etc.
+- Has no built-in web browser-specific objects: e.g. XMLHttpRequest, Web Workers API and etc.
 
 Full documentation can be found in [docs](../blob/master/component/docs) sub-folder inside your `foo_spider_monkey_panel` installation (e.g. `foobar2000/user-components/foo_spider_monkey_panel/docs`)
 
