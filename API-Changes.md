@@ -2,6 +2,8 @@ See [Interfaces.js][Interfaces_JS] for the latest detailed documentation.
 
 ## [Unreleased]
 
+Note: despite changing scripting engine to `SpiderMonkey`, the file-system and web access is still provided via ActiveX objects.
+
 ### Added
 - JavaScript is now conformant to ES2017 standard and has quite a few new features:
    - [ES2015/ES6](http://es6-features.org).
