@@ -7,5 +7,5 @@
 
 ## Installation
 
-1. Download the [latest release](https://github.com/TheQwertiest/foo-jscript-panel/releases/latest).
+1. Download the [latest release](https://github.com/TheQwertiest/foo-jscript-panel/releases/latest) (you only need `foo_spider_monkey_panel.fb2k-component`).
 1. Install the component using the [following instructions](http://wiki.hydrogenaud.io/index.php?title=Foobar2000:How_to_install_a_component).
