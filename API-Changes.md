@@ -1,5 +1,18 @@
 See [Interfaces.js][Interfaces_JS] for the latest detailed documentation.
 
+## v1.0.1
+
+### Added
+- Added `utils.ShowHtmlDialog()` method.  
+  This method allows the creation of modal HTML windows rendered by IE8 engine.  
+  `utils.ShowHtmlDialog(window_id, code_or_file, { width: window_w, height: window_h, data: callback_data })`.  
+  - `code_or_file`: either html code or path to html file (must be set with `file://` prefix).  
+  - `data`: will be saved in `window.external.dialogArguments` object and can be accessed from JavaScript executed inside HTML window.
+  - Method returns value set to `window.returnValue` from HTML code.
+
+### Added
+- Removed `utils.CreateHtmlWindow()` method, since it was totally broken.
+
 ## v1.0.0
 
 Note: despite changing scripting engine to `SpiderMonkey`, the file-system and web access is still provided via ActiveX objects.
@@ -19,12 +32,7 @@ Note: despite changing scripting engine to `SpiderMonkey`, the file-system and w
   `window.DefinePanel(panel_name, { author: author_name, version: version_string, features: {drag_n_drop: boolean} } )`.  
   - The second argument and all of it's properties are optional.  
   - `drag_n_drop` is `false` by default.
-- Added `utils.CreateHtmlWindow()` method.  
-  This method allows the creation of HTML windows rendered by IE8 engine.  
-  `utils.CreateHtmlWindow(html_code, { width: window_w, height: window_h, title: window_title, data: callback_data, fn: callback_fn })`.  
-  - The second argument and all of it's properties are optional.  
-  - `data`: will be saved in `window.stored_data` object and can be accessed from JavaScript executed inside HTML window. This data is read-only and should not be modified.  
-  - `fn`: will be saved in `window.stored_function` object and can be accessed from JavaScript as well. This function can have up to 7 arguments and can be used as callback to pass some data back to the caller.
+- **[BROKEN, DON'T USE]** Added `utils.CreateHtmlWindow()` method.
 
 ### Breaking changes
 | Change | Reason | Workaround |
