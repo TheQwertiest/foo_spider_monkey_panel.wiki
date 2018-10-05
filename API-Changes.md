@@ -1,9 +1,11 @@
 See [Interfaces.js][Interfaces_JS] for the latest detailed documentation.
 
+Note: API marked with **[Experimental]** are subject to change and might not be stable or fully functional.
+
 ## v1.0.1
 
 ### Added
-- Added `utils.ShowHtmlDialog()` method.  
+- **[Experimental]** Added `utils.ShowHtmlDialog()` method.  
   This method allows the creation of modal HTML windows rendered by IE8 engine.  
   `utils.ShowHtmlDialog(window_id, code_or_file, { width: window_w, height: window_h, data: callback_data })`.  
   - `code_or_file`: either html code or path to html file (must be set with `file://` prefix).  
