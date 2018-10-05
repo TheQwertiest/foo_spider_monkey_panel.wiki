@@ -12,7 +12,7 @@ Note: API marked with **[Experimental]** is subject to change and might not be s
   - `data`: will be saved in `window.external.dialogArguments` object and can be accessed from JavaScript executed inside HTML window.
   - Method returns value set to `window.returnValue` from HTML code.
 
-### Added
+### Removed
 - Removed `utils.CreateHtmlWindow()` method, since it was totally broken.
 
 ## v1.0.0
