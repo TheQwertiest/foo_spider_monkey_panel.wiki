@@ -4,7 +4,7 @@ To open `Configuration Window` of panel you have to either:
 
 <details><summary>Configuration Window</summary><p>
 
-![Configuration Window](https://github.com/marc2k3/foo_jscript_panel/wiki/Configuration-Window.png)
+![Configuration Window](https://github.com/theqwertiest/foo_spider_monkey_panel/wiki/images/panel_config.png)
 </p></details>
 
 ### Tools
