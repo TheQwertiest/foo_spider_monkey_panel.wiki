@@ -1,6 +1,6 @@
 See [Interfaces.js][Interfaces_JS] for the latest detailed documentation.
 
-Note: API marked with **[Experimental]** are subject to change and might not be stable or fully functional.
+Note: API marked with **[Experimental]** is subject to change and might not be stable or fully functional.
 
 ## v1.0.1
 
