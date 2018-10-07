@@ -24,7 +24,7 @@ Note: for performance reasons it's advised to define only those callbacks that y
 
 ### Controlling foobar2000 and accessing WinAPI
 
-SMP provides a lot of JavaScript extensions to simplify the work with foobar2000. All of those are documented in see [docs/js_doc/Interfaces.js](../blob/master/component/docs/js_doc/Interfaces.js).
+SMP provides a lot of JavaScript extensions to simplify the work with foobar2000. All of those are documented in [docs/js_doc/Interfaces.js](../blob/master/component/docs/js_doc/Interfaces.js).
 
 These extension are divided in the following namespaces:
 
