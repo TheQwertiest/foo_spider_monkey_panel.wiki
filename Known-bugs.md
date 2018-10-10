@@ -1,5 +1,5 @@
-* Gibberish text in error report if script filename contains UTF8 characters ([Issue #1](https://github.com/TheQwertiest/foo_spider_monkey_panel/issues/1)).
-* **[Unfixable]** JavaScript errors are suppressed if thrown inside ActiveX object method, this includes syntax errors as well: 
+- Gibberish text in error report if script filename contains UTF8 characters ([Issue #1](https://github.com/TheQwertiest/foo_spider_monkey_panel/issues/1)).
+- **\[Unfixable]** JavaScript errors are suppressed if thrown inside ActiveX object method, this includes syntax errors as well: 
 ```javascript
 xhr = new ActiveXObject('Microsoft.XMLHTTP');
 xhr.open(method, url, true);
