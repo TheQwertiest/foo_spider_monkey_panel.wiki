@@ -10,7 +10,7 @@ Full documentation can be found in [docs](../blob/master/component/docs) sub-fol
 #### Table of Contents
 - [Handling foobar2000 events](#handling-foobar2000-events)
 - [Controlling foobar2000 and accessing WinAPI](#controlling-foobar2000-and-accessing-winapi)
-- [Web access and file system access](#web-access-and-file-system-access)
+- [Web access and file system access](#web-and-file-system-access)
 - [Samples](#samples)
 ___
 ### Handling foobar2000 events
