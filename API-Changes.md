@@ -49,7 +49,7 @@ Note: despite changing scripting engine to `SpiderMonkey`, the file-system and w
 | Removed `toArray()` | Not needed anymore: all corresponding methods return a proper JS array now | Remove those methods |
 | Removed `FbMetadbHandleList.Item()` | Not needed anymore: `FbMetadbHandleList` has proper array accessors now | Replace `.Item(i)` with `[i]` |
 | Changed `utils.Version` return type: returns `string` instead of `number` | Component uses [semantic versioning](https://semver.org/), which  requires string representation | Remove all version checks - the versioning is different from JSP anyway | 
-| New limitations imposed on `on_notify_data` callback regarding `data` argument(see [docs][callbacks_js]) | Limitations are brought by JS engine | Deep clone `data` when storing it |
+| New limitations imposed on `on_notify_data` callback regarding `data` argument(see [docs][callbacks_js]) | Limitations are brought by the JS engine | Don't modify `data` and make a deep clone when storing it |
 | Removed old `==PREPROCESSOR==` panel header support | Old header could only be used in the main configure panel and was not a proper JS method | Replace with the following:<br>`window.DefinePanel('Panel Name', { author: 'Author', version: 'Version', features: {drag_n_drop: true\|false}} );` |
 | Most methods have much stricter error checks | Before, methods could fail silently without doing anything, which made diagnosing errors unnecessary hard | Fix incorrect calls and arguments |
 
