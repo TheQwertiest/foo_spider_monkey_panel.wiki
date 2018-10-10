@@ -3,11 +3,11 @@ See [Interfaces.js][interfaces_js] for the latest detailed documentation.
 Note: API marked with **\[Experimental]** is subject to change and might not be stable or fully functional.
 
 #### Table of Contents
-* [v1.0.1](#v102)
+* [v1.0.3](#v103)
 * [v1.0.1](#v101)
 * [v1.0.0](#v100)
 ___
-## v1.0.2
+## v1.0.3
 
 ### Changed
 - Reimplemented `utils.ShowHtmlDialog()`:
