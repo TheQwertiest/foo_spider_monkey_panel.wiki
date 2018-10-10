@@ -1,11 +1,15 @@
 See [Interfaces.js][Interfaces_JS] for the latest detailed documentation.
 
-Note: API marked with **[Experimental]** is subject to change and might not be stable or fully functional.
+Note: API marked with **\[Experimental]** is subject to change and might not be stable or fully functional.
 
+#### Table of Contents
+* [v1.0.1](#v101)
+* [v1.0.0](#v100)
+___
 ## v1.0.1
 
 ### Added
-- **[Experimental]** Added `utils.ShowHtmlDialog()` method.  
+- **\[Experimental]** Added `utils.ShowHtmlDialog()` method.  
   This method allows the creation of modal HTML windows rendered by IE8 engine.  
   `utils.ShowHtmlDialog(window_id, code_or_file, { width: window_w, height: window_h, data: callback_data })`.  
   - `code_or_file`: either html code or path to html file (must be set with `file://` prefix).  
@@ -34,7 +38,7 @@ Note: despite changing scripting engine to `SpiderMonkey`, the file-system and w
   `window.DefinePanel(panel_name, { author: author_name, version: version_string, features: {drag_n_drop: boolean} } )`.  
   - The second argument and all of it's properties are optional.  
   - `drag_n_drop` is `false` by default.
-- **[BROKEN, DON'T USE]** Added `utils.CreateHtmlWindow()` method.
+- **\[BROKEN, DON'T USE]** Added `utils.CreateHtmlWindow()` method.
 
 ### Breaking changes
 | Change | Reason | Workaround |
@@ -45,7 +49,9 @@ Note: despite changing scripting engine to `SpiderMonkey`, the file-system and w
 | Removed `toArray()` | Not needed anymore: all corresponding methods return a proper JS array now | Remove those methods |
 | Removed `FbMetadbHandleList.Item()` | Not needed anymore: `FbMetadbHandleList` has proper array accessors now | Replace `.Item(i)` with `[i]` |
 | Changed `utils.Version` return type: returns `string` instead of `number` | Component uses [semantic versioning](https://semver.org/), which  requires string representation | Remove all version checks - the versioning is different from JSP anyway | 
+| New limitations imposed on `on_notify_data` callback regarding `data` argument(see [docs][callbacks_js]) | Limitations brought by a new JS engine | Deep clone `data` when storing it |
 | Removed old `==PREPROCESSOR==` panel header support | Old header could only be used in the main configure panel and was not a proper JS method | Replace with the following:<br>`window.DefinePanel('Panel Name', { author: 'Author', version: 'Version', features: {drag_n_drop: true\|false}} );` |
 | Most methods have much stricter error checks | Before, methods could fail silently without doing anything, which made diagnosing errors unnecessary hard | Fix incorrect calls and arguments |
 
-[Interfaces_JS]: https://github.com/TheQwertiest/foo_spider_monkey_panel/blob/master/component/docs/js_doc/Interfaces.js
+[interfaces_js]: https://github.com/TheQwertiest/foo_spider_monkey_panel/blob/master/component/docs/js_doc/Interfaces.js
+[callbacks_js]: https://github.com/TheQwertiest/foo_spider_monkey_panel/blob/master/component/docs/Callbacks.js
