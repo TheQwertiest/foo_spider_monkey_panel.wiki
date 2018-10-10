@@ -1,11 +1,21 @@
-See [Interfaces.js][Interfaces_JS] for the latest detailed documentation.
+See [Interfaces.js][interfaces_js] for the latest detailed documentation.
 
 Note: API marked with **\[Experimental]** is subject to change and might not be stable or fully functional.
 
 #### Table of Contents
+* [v1.0.1](#v102)
 * [v1.0.1](#v101)
 * [v1.0.0](#v100)
 ___
+## v1.0.2
+
+### Changed
+- Reimplemented `utils.ShowHtmlDialog()`:
+  - No longer considered **\[Experimental]** and is safe to use.
+  - Does not return a value anymore.
+  - Utilizes the latest non-Edge IE that you have on your system.
+  - More options: `width`, `height`, `x`, `y`, `center`, `context_menu`, `resizable`, `selection`, `scroll`.
+
 ## v1.0.1
 
 ### Added
