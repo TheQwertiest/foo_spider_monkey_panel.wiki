@@ -2,7 +2,7 @@
 Mozilla developers are very generous on `assert`s, but these will only trigger on `Debug` configuration.  
 There are a lot of them and they will pick up most of the errors in handling SpiderMonkey API.
 
-Note: to use debug `spider_monkey_panel.dll` you need corresponding SpiderMonkey debug binaries.
+Note: to use debug `foo_spider_monkey_panel.dll` you need corresponding SpiderMonkey debug binaries.
 
 ### Test with GCZeal
 If you make some changes related to JS API, don't forget to test them with GCZeal.  
