@@ -6,7 +6,7 @@ SMP JavaScript interface can be integrated in various IDE for early error detect
      ```javascript
      /// <reference path="./../../docs/js/foo_spider_monkey_panel.js">
      ```
-   - Or add a `jsconfig.json` file in the root of your Visual Studio Code project with the path to interface directory:
+   - Or add a `jsconfig.json` file in the root of your Visual Studio Code project with the path to `docs\js` directory:
      ```json
      {
          "include": [
@@ -16,7 +16,7 @@ SMP JavaScript interface can be integrated in various IDE for early error detect
      ```
 - IntelliJ [Idea Ultimate](https://www.jetbrains.com/idea/download/#section=windows)/[WebStorm](https://www.jetbrains.com/webstorm/download/#section=windows):  
    - `File`>`Settings`>`Languages`>`JavaScript`>`Libraries`>`Add...`>`+`>`Attach Directories...`> Choose `foo_spider_monkey_panel\docs\js` directory.  
-<p style="padding=100px;"><details style="color:blue;font-size:46px;"><summary style="color:blue;font-size:46px;">Screenshot</summary><p>
+<details><summary>Screenshot</summary>
 
 ![IntelliJ integration](https://github.com/theqwertiest/foo_spider_monkey_panel/wiki/images/intellij_integration.png)
-</details><p>
+</details>
