@@ -8,7 +8,7 @@ All SMP panels are defined with JavaScript, which is:
 Full documentation can be found in `docs` sub-folder inside your `foo_spider_monkey_panel` installation (e.g. `foobar2000/user-components/foo_spider_monkey_panel/docs`):
 - `html`: contains HTML documentation, which is organized, has proper formatting, hyperlinks and etc. `index.html` is the main page.
 - `js`: contains JSDoc documentation, which is mainly designed for [[IDE integration|Integration in Visual Studio Code, IntelliJ Idea and WebStorm]] (that is for type checking, auto-completition and etc).
-
+___
 #### Table of Contents
 - [Handling foobar2000 events](#handling-foobar2000-events)
 - [Controlling foobar2000 and accessing WinAPI](#controlling-foobar2000-and-accessing-winapi)
