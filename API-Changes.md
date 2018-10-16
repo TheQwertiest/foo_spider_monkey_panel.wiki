@@ -1,4 +1,4 @@
-See `docs/html` sub-folder inside your foo_spider_monkey_panel installation (e.g. `foobar2000/user-components/foo_spider_monkey_panel/docs/html`) for the latest detailed documentation.
+For the latest detailed documentation use `docs/html/foo_spider_monkey_panel.html` inside your `foo_spider_monkey_panel` installation (e.g. `foobar2000/user-components/foo_spider_monkey_panel/docs`).
 
 Note: API marked with **\[Experimental]** is subject to change and might not be stable or fully functional.
 
