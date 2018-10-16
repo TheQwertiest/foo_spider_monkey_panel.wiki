@@ -1,4 +1,4 @@
-See [Interfaces.js][interfaces_js] for the latest detailed documentation.
+See `docs/html` sub-folder inside your foo_spider_monkey_panel installation (e.g. `foobar2000/user-components/foo_spider_monkey_panel/docs/html`) for the latest detailed documentation.
 
 Note: API marked with **\[Experimental]** is subject to change and might not be stable or fully functional.
 
@@ -63,5 +63,4 @@ Note: despite changing scripting engine to `SpiderMonkey`, the file-system and w
 | Removed old `==PREPROCESSOR==` panel header support | Old header could only be used in the main configure panel and was not a proper JS method | Replace with the following:<br>`window.DefinePanel('Panel Name', { author: 'Author', version: 'Version', features: {drag_n_drop: true\|false}} );` |
 | Most methods have much stricter error checks | Before, methods could fail silently without doing anything, which made diagnosing errors unnecessary hard | Fix incorrect calls and arguments |
 
-[interfaces_js]: https://github.com/TheQwertiest/foo_spider_monkey_panel/blob/master/component/docs/js_doc/Interfaces.js
 [callbacks_js]: https://github.com/TheQwertiest/foo_spider_monkey_panel/blob/master/component/docs/Callbacks.js
