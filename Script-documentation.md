@@ -17,7 +17,7 @@ ___
 ___
 ### Handling foobar2000 events
 
-Foobar2000 and panel events are translated to callback invocations for example: 
+Foobar2000 and panel events are translated to callback invocations, for example: 
 - `new track being played` event from fb2k will invoke `on_playback_new_track(new_track_handle)` function from user script, if such function was defined.
 - `panel's size has changed` > `on_size(width, height)`; 
 - `mouse moved` > `on_mouse_move(x, y, mask)`
