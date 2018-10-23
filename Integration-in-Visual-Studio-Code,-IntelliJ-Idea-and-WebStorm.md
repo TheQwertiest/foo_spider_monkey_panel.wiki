@@ -16,6 +16,7 @@ SMP JavaScript interface can be integrated in various IDE for early error detect
      ```
 - IntelliJ [Idea Ultimate](https://www.jetbrains.com/idea/download/#section=windows)/[WebStorm](https://www.jetbrains.com/webstorm/download/#section=windows):  
    - `File`>`Settings`>`Languages`>`JavaScript`>`Libraries`>`Add...`>`+`>`Attach Directories...`> Choose `foo_spider_monkey_panel\docs\js` directory.  
+   - `CTRL-Q` for definition peek.
 <details><summary>Screenshot</summary>
 
 ![IntelliJ integration](https://github.com/theqwertiest/foo_spider_monkey_panel/wiki/images/intellij_integration.png)
