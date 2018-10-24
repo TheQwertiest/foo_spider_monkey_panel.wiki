@@ -3,10 +3,22 @@ For the latest detailed documentation use `docs/html/index.html` inside your `fo
 Note: API marked with **\[Experimental]** is subject to change and might not be stable or fully functional.
 
 #### Table of Contents
+* [v1.0.4](#v104)
 * [v1.0.3](#v103)
 * [v1.0.1](#v101)
 * [v1.0.0](#v100)
 ___
+## v1.0.4
+
+### Added
+- Added `FbMetadbHandleList.RemoveAttachImages` method.
+
+### Changed
+- Rewrote `plman.PlaylistRecyclerManager`, since it was broken:
+   - Replaced `Name` property with `GetName` method.
+   - Replaced `Content` property with `GetContent` method.
+   - Renamed to `plman.PlaylistRecycler`.
+
 ## v1.0.3
 
 ### Changed
