@@ -46,11 +46,12 @@ ___
 Note: despite changing scripting engine to `SpiderMonkey`, the file-system and web access is still provided via ActiveX objects.
 
 ### Added
-- JavaScript is now conformant to ES2017 standard and has quite a few new features:
+- JavaScript is now conformant to ES2018 standard and has quite a few new features:
    - [ES2015/ES6](http://es6-features.org).
    - [ES2016/ES7](https://medium.freecodecamp.org/ecmascript-2016-es7-features-86903c5cab70).
    - [ES2017/ES8](https://edgecoders.com/whats-new-in-es2017-or-es8-for-javascript-40352b089780).
    - [Full ES2015-ES2017 overview](https://flaviocopes.com/ecmascript/).
+   - [ES2018/ES9](https://medium.com/front-end-hacking/javascript-whats-new-in-ecmascript-2018-es2018-17ede97f36d5).
 - All methods that returned `VBArray` before return a proper JS array now.
 - `FbMetadbHandleList` items now can be accessed with [ ] operator.
 - Added global `include('path/to/script.js')` method.  
