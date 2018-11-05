@@ -3,11 +3,20 @@ For the latest detailed documentation use `docs/html/index.html` inside your `fo
 Note: API marked with **\[Experimental]** is subject to change and might not be stable or fully functional.
 
 #### Table of Contents
-* [v1.0.4](#v104)
-* [v1.0.3](#v103)
-* [v1.0.1](#v101)
-* [v1.0.0](#v100)
+- [v1.0.5](#v105)
+- [v1.0.4](#v104)
+- [v1.0.3](#v103)
+- [v1.0.1](#v101)
+- [v1.0.0](#v100)
 ___
+## v1.0.5
+
+### Added
+- Added `window` properties for memory tracking:
+  - `window.MemoryLimit`: maximum allowed memory usage for the component. If the total memory usage exceeds this value, all panels will fail with OOM error.
+  - `window.PanelMemoryUsage`: memory usage of the current panel.
+  - `window.TotalMemoryUsage`: total memory usage of all panels.
+
 ## v1.0.4
 
 ### Added
