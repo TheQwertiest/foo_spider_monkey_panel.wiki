@@ -56,6 +56,22 @@ var item = items[0];
 ```
 </p></details>
 
+#### Replace `plman.PlaylistRecyclerManager` with `plman.PlaylistRecycler`; replace calls to it's properties:  `Name`>`GetName`, `Content`>`GetContent`:
+<details><summary>Before</summary><p>
+
+```javascript
+var playlist_name = plman.PlaylistRecyclerManager.Name(i);
+var playlist_content = plman.PlaylistRecyclerManager.Content(i);
+```
+</p></details>
+<details><summary>After</summary><p>
+
+```javascript
+var playlist_name = plman.PlaylistRecycler.GetName(i);
+var playlist_content = plman.PlaylistRecycler.GetContent(i);
+```
+</p></details>
+
 #### If there are errors about unknown methods or properties, make sure that corresponding methods and properties have the valid case:
 <details><summary>Before</summary><p>
 
