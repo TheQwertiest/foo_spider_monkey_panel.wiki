@@ -4,7 +4,7 @@ Most of these can be automated by using `Find & Replace` command in your favouri
 #### Replace old headers:
 <details><summary>Before</summary><p>
 
-```
+```javascript
 // ==PREPROCESSOR==
 // @name "MyScript"
 // @author "Me"
@@ -13,7 +13,7 @@ Most of these can be automated by using `Find & Replace` command in your favouri
 // @import "%fb2k_path%\path\to\script2.js"
 // @feature "dragdrop"
 // ==/PREPROCESSOR==
-```javascript
+```
 </p></details>
 <details><summary>After</summary><p>
 
