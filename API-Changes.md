@@ -30,6 +30,7 @@ ___
 
 ### Changed
   - `fb.DoDragDrop` now requires an additional `window.ID` argument.
+  - New `Text` property in `action` argument of `on_drag_*` callbacks: setting this property will change the drop text on drag window.
   - [**Deprecated**]`fb.CreateHandleList`: use `FbMetadbHandleList` constructor instead.
 
 ## v1.0.5
