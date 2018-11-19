@@ -30,7 +30,7 @@ ___
 
 ### Changed
   - `fb.DoDragDrop` now requires an additional `window.ID` argument.
-  - `fb.CreateHandleList` is marked as **Deprecated** and will be removed in v2.0.0: use `FbMetadbHandleList` constructor instead.
+  - [**Deprecated**]`fb.CreateHandleList`: use `FbMetadbHandleList` constructor instead.
 
 ## v1.0.5
 
