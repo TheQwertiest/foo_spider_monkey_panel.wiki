@@ -1,14 +1,36 @@
 For the latest detailed documentation use `docs/html/index.html` inside your `foo_spider_monkey_panel` installation (e.g. `foobar2000/user-components/foo_spider_monkey_panel/docs`).
 
 Note: API marked with **\[Experimental]** is subject to change and might not be stable or fully functional.
+Note: API marked with **\[Deprecated]** will be removed in future versions and thus should not be used.
 
 #### Table of Contents
+- [v1.1.0](#v110)
 - [v1.0.5](#v105)
 - [v1.0.4](#v104)
 - [v1.0.3](#v103)
 - [v1.0.1](#v101)
 - [v1.0.0](#v100)
 ___
+## v1.1.0
+
+### Added
+  - Added `clearInterval`, `clearTimeout`, `setInterval`, `setTimeout` methods to global namespace.  
+    They work the same as corresponding `window.ClearInterval`, `window.ClearTimeout`, `window.SetInterval`, `window.SetTimeout` methods.
+  - Added `gdi.LoadImageSyncV2` method.  
+    Works the same as `gdi.LoadImageSync`, but returns a Promise object instead of calling `on_load_image_done`.
+  - Added `utils.GetAlbumArtAsyncV2` method.  
+    Works the same as `gdi.GetAlbumArtAsync`, but returns a Promise object instead of calling `on_get_album_art_done`.
+  - Added arguments to `FbProfiler.Print`: additional message and an option to disable component info.
+  - Added global constructors for the following objects:
+    - `FbMetadbHandleList`: from another `FbMetadbHandleList`, from an array of `FbMetadbHandle`, from a single `FbMetadbHandle` and a default constructor.
+    - `GdiBitmap`: from another `GdiBitmap`.
+    - `FbProfiler`: accepts the same arguments as `fb.CreateProfiler`.
+    - `FbTitleFormat`: accepts the same arguments as `fb.TitleFormat`.
+
+### Changed
+  - `fb.DoDragDrop` now requires an additional `window.ID` argument.
+  - `fb.CreateHandleList` is marked as **Deprecated** and will be removed in v2.0.0: use `FbMetadbHandleList` constructor instead.
+
 ## v1.0.5
 
 ### Added
