@@ -72,6 +72,20 @@ var playlist_content = plman.PlaylistRecycler.GetContent(i);
 ```
 </p></details>
 
+#### Add `window.ID` argument to `fb.DoDragDrop`:
+<details><summary>Before</summary><p>
+
+```javascript
+fb.DoDragDrop(cur_playlist_selection, g_drop_effect.copy);
+```
+</p></details>
+<details><summary>After</summary><p>
+
+```javascript
+fb.DoDragDrop(window.ID, cur_playlist_selection, g_drop_effect.copy);
+```
+</p></details>
+
 #### If there are errors about unknown methods or properties, make sure that corresponding methods and properties have the valid case:
 <details><summary>Before</summary><p>
 
