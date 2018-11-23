@@ -4,7 +4,7 @@
 - Configuration
   - [[Panel|Panel configuration]]
   - [[Editor|Editor configuration]]
-- [[Documentation|Script documentation]]
+- [[Script documentation|Script documentation]]
   - [[IDE integration|Integration in Visual Studio Code, IntelliJ Idea and WebStorm]]
   - [[API changes|API changes]]
   - [[Known bugs|Known bugs]]
