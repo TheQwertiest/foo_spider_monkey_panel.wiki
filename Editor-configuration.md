@@ -1,4 +1,4 @@
-Editor style in `Panel configuration` can be configured in `Preferences > Tools > Spider Monkey Panel`:
+Editor style in `Panel configuration` can be configured through `Preferences > Tools > Spider Monkey Panel`:
 
 <details><summary>Editor Properties</summary><p>
 
