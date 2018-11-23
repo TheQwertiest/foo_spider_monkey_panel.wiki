@@ -5,9 +5,9 @@ To open `Configuration Window` of panel you have to either:
 <details><summary>Configuration Window</summary><p>
 
 ![Configuration Window](https://github.com/theqwertiest/foo_spider_monkey_panel/wiki/images/panel_config.png)
-</p></details>
+</p></details><br>
 
-Note: editor style can be changed through `Preferences` (see [[Editor configuration|Editor configuration]]).
+Note: editor style can be changed through `Preferences`(see [[Editor configuration|Editor configuration]]).
 
 ### Tools
 
