@@ -29,5 +29,5 @@
 ## Creating .fb2k-component package
 
 1. Change current directory to `foo_spider_monkey_panel/scripts`.
-1. Execute `pack_component.bat`: this script will pack all the required files to `foo_spider_monkey_panel/scripts/foo_spider_monkey_panel.fb2k-component`.
+1. Execute `pack_component.bat`: this script will pack all the required files to `_result/%Configuration%/foo_spider_monkey_panel.fb2k-component`.
    - `pack_component.bat --debug` will create the package from debug binaries.
