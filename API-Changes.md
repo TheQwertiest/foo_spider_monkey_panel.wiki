@@ -5,6 +5,7 @@ Legend:
 - API marked with **\[Deprecated]** will be removed in future versions and thus should not be used.
 
 #### Table of Contents
+- [v1.1.2](#v112)
 - [v1.1.0](#v110)
 - [v1.0.5](#v105)
 - [v1.0.4](#v104)
@@ -12,26 +13,35 @@ Legend:
 - [v1.0.1](#v101)
 - [v1.0.0](#v100)
 ___
+## v1.1.2
+
+### Added
+- Added optional `options` argument to `fb.DoDragDrop`, which might contain the following modifiers:
+  - `show_text` (default `true`): if true, will add track count text
+  - `use_album_art` (default `true`): if true, will use album art of the focused item from dragged tracks (if available)
+  - `use_theming` (default `true`): if true, will use Windows drag window style. Album art and custom image are resized to fit when Windows style is active.
+  - `custom_image` (default `undefined`): custom dragging image. Will be also displayed if use_album_art is true, but there is no album art available.
+
 ## v1.1.0
 
 ### Added
-  - Added `clearInterval`, `clearTimeout`, `setInterval`, `setTimeout` methods to global namespace.  
-    They work the same as corresponding `window.ClearInterval`, `window.ClearTimeout`, `window.SetInterval`, `window.SetTimeout` methods.
-  - Added `gdi.LoadImageSyncV2` method.  
+- Added `clearInterval`, `clearTimeout`, `setInterval`, `setTimeout` methods to global namespace.  
+  They work the same as corresponding `window.ClearInterval`, `window.ClearTimeout`, `window.SetInterval`, `window.SetTimeout` methods.
+- Added `gdi.LoadImageSyncV2` method.  
     Works the same as `gdi.LoadImageSync`, but returns a Promise object instead of calling `on_load_image_done`.
-  - Added `utils.GetAlbumArtAsyncV2` method.  
+- Added `utils.GetAlbumArtAsyncV2` method.  
     Works the same as `gdi.GetAlbumArtAsync`, but returns a Promise object instead of calling `on_get_album_art_done`.
-  - Added arguments to `FbProfiler.Print`: additional message and an option to disable component info.
-  - Added global constructors for the following objects:
-    - `FbMetadbHandleList`: from another `FbMetadbHandleList`, from an array of `FbMetadbHandle`, from a single `FbMetadbHandle` and a default constructor.
-    - `GdiBitmap`: from another `GdiBitmap`.
-    - `FbProfiler`: accepts the same arguments as `fb.CreateProfiler`.
-    - `FbTitleFormat`: accepts the same arguments as `fb.TitleFormat`.
+- Added arguments to `FbProfiler.Print`: additional message and an option to disable component info.
+- Added global constructors for the following objects:
+  - `FbMetadbHandleList`: from another `FbMetadbHandleList`, from an array of `FbMetadbHandle`, from a single `FbMetadbHandle` and a default constructor.
+  - `GdiBitmap`: from another `GdiBitmap`.
+  - `FbProfiler`: accepts the same arguments as `fb.CreateProfiler`.
+  - `FbTitleFormat`: accepts the same arguments as `fb.TitleFormat`.
 
 ### Changed
-  - `fb.DoDragDrop` now requires an additional `window.ID` argument.
-  - New `Text` property in `action` argument of `on_drag_*` callbacks: setting this property will change the drop text on drag window.
-  - [**Deprecated**]`fb.CreateHandleList`: use `FbMetadbHandleList` constructor instead.
+- `fb.DoDragDrop` now requires an additional `window.ID` argument.
+- New `Text` property in `action` argument of `on_drag_*` callbacks: setting this property will change the drop text on drag window.
+- [**Deprecated**]`fb.CreateHandleList`: use `FbMetadbHandleList` constructor instead.
 
 ## v1.0.5
 
