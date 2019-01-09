@@ -20,7 +20,7 @@ ___
   - `show_text` (default `true`): if true, will add track count text
   - `use_album_art` (default `true`): if true, will use album art of the focused item from dragged tracks (if available)
   - `use_theming` (default `true`): if true, will use Windows drag window style. Album art and custom image are resized to fit when Windows style is active.
-  - `custom_image` (default `undefined`): custom dragging image. Will be also displayed if use_album_art is true, but there is no album art available.
+  - `custom_image` (default `undefined`): custom dragging image. Will be also displayed if `use_album_art` is true, but there is no album art available.
 
 ## v1.1.0
 
