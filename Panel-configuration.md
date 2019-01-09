@@ -9,9 +9,7 @@ To open `Configuration Window` of panel you have to either:
 
 Note: editor style can be changed through `Preferences`(see [[Editor configuration|Editor configuration]]).
 
-### Tools
-
-From here, you can `Import` or `Export` your scripts. You can also undo any changes since the window was opened or reset back to the default script.
+## Menu > Panel Features
 
 ### Edge Style
 
