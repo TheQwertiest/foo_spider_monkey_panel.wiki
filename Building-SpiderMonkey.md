@@ -25,7 +25,7 @@ cd _build
 mozmake
 ```
 Build artifacts will be located in the following paths:
-  - `_build/dist`: `.dll` and includes.
+  - `_build/dist`: `.dll` and headers.
   - `_build/js/src/build`: `mozjs-60.lib` and `mozjs-60.pdb`.
   - `_build/config/external/nspr/ds`: `plds4.pdb`.
   - `_build/config/external/nspr/libc`: `plc4.pdb`.
