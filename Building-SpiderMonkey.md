@@ -5,7 +5,7 @@ Preparation steps:
  - Download and install [MozillaBuild](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Windows_Prerequisites#Required_tools).
 
 Build steps:
-- Launch `x86 Native Tools Command Prompt for VS2017` which should be supplied with your Visual Studio 2017 installation.
+- Launch `x86 Native Tools Command Prompt for VS2017` (supplied with Visual Studio 2017 installation).
 - Execute the following commands:
 ```bash
 # Switch to your `MozillaBuild` installation folder.
