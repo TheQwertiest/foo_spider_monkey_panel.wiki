@@ -15,11 +15,10 @@
    - If you want to use pre-built SpiderMonkey, execute `setup.bat`: this script will download and initialize all submodules and will also apply compatibility patches.
    - Otherwise, you can build and use your own Mozilla SpiderMonkey engine binaries (ESR60):
      <details><summary>Instructions</summary><p>
-     1. Build from the official <a href="https://github.com/mozilla/gecko-dev/tree/esr60">repository</a>.<br>
+     1. [[Build SpiderMonkey|Building SpiderMonkey]].<br>
      2. Put SpiderMonkey engine binaries and headers in `foo_spider_monkey_panel/mozjs` folder using the following pattern:<br>
         <blockquote>Configuration = Release or Debug<br>
         mozjs / %Configuration% / bin / *.dll<br>
-        mozjs / %Configuration% / lib / *.lib<br>
         mozjs / %Configuration% / include / *.h</blockquote>
      3. Execute `setup.bat --skip_mozjs`.
      </p></details>
