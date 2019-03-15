@@ -24,7 +24,7 @@ cd _build
 ../configure --enable-nspr-build --disable-jemalloc --disable-js-shell --disable-tests` 
 mozmake
 ```
-- Build artifacts will be located in the following paths:
+Build artifacts will be located in the following paths:
   - `_build/dist`: `.dll` and includes.
   - `_build/js/src/build`: `mozjs-60.lib` and `mozjs-60.pdb`.
   - `_build/config/external/nspr/ds`: `plds4.pdb`.
