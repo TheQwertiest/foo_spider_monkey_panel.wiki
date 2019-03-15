@@ -19,7 +19,7 @@
      2. Put SpiderMonkey engine binaries and headers in `foo_spider_monkey_panel/mozjs` folder using the following pattern:<br>
         <blockquote>Configuration = Release or Debug<br>
         mozjs / %Configuration% / bin / *.dll | *.pdb<br>
-        mozjs / %Configuration% / lib/ *.lib<br>
+        mozjs / %Configuration% / lib / *.lib<br>
         mozjs / %Configuration% / include / *.h</blockquote>
      3. Execute `setup.bat --skip_mozjs`.
      </p></details>
