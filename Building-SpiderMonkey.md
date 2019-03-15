@@ -5,8 +5,8 @@ Preparation steps:
  - Download and install [MozillaBuild](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Build_Instructions/Windows_Prerequisites#Required_tools).
 
 Build steps:
-- Launch `x86 Native Tools Command Prompt for VS2017` (supplied with Visual Studio 2017 installation).
-- Execute the following commands:
+1. Launch `x86 Native Tools Command Prompt for VS2017` (supplied with Visual Studio 2017 installation).
+1. Execute the following commands:
 ```bash
 # Switch to your `MozillaBuild` installation folder.
 cd ${YOUR_MOZILLA_BUILD_PATH}
@@ -24,7 +24,7 @@ cd _build
 ../configure --enable-nspr-build --disable-jemalloc --disable-js-shell --disable-tests` 
 mozmake
 ```
-- Build artifacts will be located in the following paths:
+1. Build artifacts will be located in the following paths:
   - `_build/dist`: `.dll` and includes.
   - `_build/js/src/build`: `mozjs-60.lib` and `mozjs-60.pdb`.
   - `_build/config/external/nspr/ds`: `plds4.pdb`.
