@@ -5,6 +5,7 @@ Legend:
 - API marked with **\[Deprecated]** will be removed in future versions and thus should not be used.
 
 #### Table of Contents
+- [v1.2.0](#v120)
 - [v1.1.2](#v112)
 - [v1.1.0](#v110)
 - [v1.0.5](#v105)
@@ -13,6 +14,16 @@ Legend:
 - [v1.0.1](#v101)
 - [v1.0.0](#v100)
 ___
+## v1.2.0
+
+### Added
+- Changed `include` behaviour:
+  - `path` argument now supports relative paths.
+  - Has `include guards` - script won't be evaluated a second time if it was evaluated before in the same panel.
+  - Has script caching - script file will be read only once from filesystem (even if it is included from different panels).
+- Added optional `options` argument to `include`, which might contain the following modifiers:
+  - `always_evaluate` (default `false`): If true, evaluates the script even if it was included before.
+
 ## v1.1.2
 
 ### Added
