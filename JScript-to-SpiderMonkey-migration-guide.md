@@ -30,6 +30,7 @@ include(fb.FoobarPath + 'path\\to\\script2.js');
 ```javascript
 var artists = tfo.EvalWithMetadbs(handle_list).toArray();
 var artist = artists[0];
+tfo.Dispose();
 ```
 </p></details>
 <details><summary>After</summary><p>
