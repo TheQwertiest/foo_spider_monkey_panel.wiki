@@ -5,6 +5,7 @@ Legend:
 - API marked with **\[Deprecated]** will be removed in future versions and thus should not be used.
 
 #### Table of Contents
+- [v1.2.2](#v122)
 - [v1.2.0](#v120)
 - [v1.1.2](#v112)
 - [v1.1.0](#v110)
@@ -14,6 +15,13 @@ Legend:
 - [v1.0.1](#v101)
 - [v1.0.0](#v100)
 ___
+
+## v1.2.2
+
+### Added
+- Added global constructor for `GdiFont`: same arguments as `gdi.Font()`.
+- Added support for passing arguments to the callback in `setInterval` and `setTimeout` (see [JavaScript docs](https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/setInterval}) for example usage).
+
 ## v1.2.0
 
 ### Added
