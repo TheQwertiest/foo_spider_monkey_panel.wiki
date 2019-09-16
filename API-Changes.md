@@ -20,7 +20,7 @@ ___
 
 ### Added
 - Added global constructor for `GdiFont`: same arguments as `gdi.Font()`.
-- Added support for passing arguments to the callback in `setInterval` and `setTimeout` (see [JavaScript docs](https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/setInterval}) for example usage).
+- Added support for passing arguments to the callback in `setInterval` and `setTimeout` (see [JavaScript docs](https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/setInterval}) for usage example).
 
 ## v1.2.0
 
